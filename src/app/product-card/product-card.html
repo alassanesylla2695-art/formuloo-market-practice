@@ -1,0 +1,33 @@
+
+<div class="product-card">
+
+  <div class="product-image">
+    <img
+      [src]="product.image"
+      [alt]="product.name"
+    />
+  </div>
+
+  <div class="product-info">
+
+    <h3>{{ product.name }}</h3>
+
+    <p class="category">
+      {{ product.category }}
+    </p>
+
+    <p class="price">
+      {{ product.price | number:'1.0-0' }} FCFA
+    </p>
+
+    <button
+      type="button"
+      (click)="onAddToCart()"
+    >
+      Ajouter au panier
+    </button>
+
+  </div>
+
+</div>
+
